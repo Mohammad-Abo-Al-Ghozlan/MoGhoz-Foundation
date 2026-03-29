@@ -72,6 +72,23 @@ Example:
 mysql -u root -p YOUR_DB_NAME < database/database.sql
 ```
 
+## Database Seeding
+
+To populate your database with initial data, use the provided seeders in the `seeders/` directory. Each seeder can be run individually with ts-node or compiled to JS and run with Node.js.
+
+Example (using ts-node):
+
+```bash
+npx ts-node seeders/users.seeder.ts
+npx ts-node seeders/roles.seeder.ts
+npx ts-node seeders/site-settings.seeder.ts
+npx ts-node seeders/about.seeder.ts
+npx ts-node seeders/services.seeder.ts
+npx ts-node seeders/contents.seeder.ts
+```
+
+> Ensure your `.env` is configured and the database is created before running seeders.
+
 ## Run Locally
 
 Start dev server:
